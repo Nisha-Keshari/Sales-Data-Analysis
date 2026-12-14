@@ -59,5 +59,4 @@ Detailed transactional breakdown with multi-attribute slicers (`Date`, `Promotio
 ## How to Use
 1. Download the `.pbix` file and the Excel dataset from this repository.
 2. Open the `.pbix` file in **Power BI Desktop**.
-3. If prompted to update the data source path, go to **Transform data → Data source settings** and point it to your local copy of the Excel file.
-4.
+
